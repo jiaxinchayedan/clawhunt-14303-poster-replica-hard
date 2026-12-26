@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <title>栎夏音乐节海报设计稿（虚构，自绘分层稿）</title>
+  <desc>由 tools/gen_design.py 生成；七个图层按 data-order 由底到顶叠放；内容自拟，不含真实演出与真实票务数据。</desc>
+  <g id="bg" data-name="背景底色" data-order="1">
+    <rect x="0" y="0" width="1200" height="720" fill="#123B4A"/>
+  </g>
+  <g id="slash" data-name="斜切色块" data-order="2">
+    <polygon points="700,0 1200,0 1200,720 520,720" fill="#F2B441"/>
+  </g>
+  <g id="title" data-name="主标题" data-order="3" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' fill="#FFF4DC">
+    <text x="72" y="249.07" font-size="96" font-weight="700">栎夏音乐节</text>
+    <text x="72" y="305.55" font-size="36.0">首日场 · DAY ONE</text>
+  </g>
+  <g id="subtitle" data-name="副标题" data-order="4" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' fill="#F2B441">
+    <text x="72" y="398.36" font-size="26">两天两场 · 河滩现场 · 日落开唱</text>
+  </g>
+  <g id="infobar" data-name="日期地点条" data-order="5">
+    <rect x="72" y="448" width="600" height="76" fill="#E4572E"/>
+    <text x="96" y="494.77" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="22" font-weight="700" fill="#FFF4DC">2027年7月17日 16:00 开场 · 栎夏河滩公园北岸草坪</text>
+  </g>
+  <g id="tiers" data-name="三行票种表" data-order="6">
+    <rect x="668" y="132" width="460" height="404" fill="#0C2B37"/>
+    <g class="tier-row" data-tier="早鸟票" data-remaining="0" fill="#8A9299" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif'>
+      <text x="712" y="212.52" font-size="26.4" font-weight="700">早鸟票</text>
+      <text x="952" y="212.52" font-size="26.4" font-weight="700" text-anchor="end">¥280</text>
+      <text x="1084" y="210.77" font-size="22" text-anchor="end">售罄</text>
+    </g>
+    <g class="tier-row" data-tier="预售票" data-remaining="69" fill="#FFF4DC" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif'>
+      <text x="712" y="316.52" font-size="26.4" font-weight="700">预售票</text>
+      <text x="952" y="316.52" font-size="26.4" font-weight="700" text-anchor="end">¥380</text>
+      <text x="1084" y="314.77" font-size="22" text-anchor="end">余票 69 张</text>
+    </g>
+    <g class="tier-row" data-tier="现场票" data-remaining="113" fill="#FFF4DC" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif'>
+      <text x="712" y="420.52" font-size="26.4" font-weight="700">现场票</text>
+      <text x="952" y="420.52" font-size="26.4" font-weight="700" text-anchor="end">¥480</text>
+      <text x="1084" y="418.77" font-size="22" text-anchor="end">余票 113 张</text>
+    </g>
+    <text x="712" y="502.77" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="22" fill="#FFF4DC">合计余票</text>
+    <text x="1084" y="502.77" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="22" font-weight="700" fill="#FFF4DC" text-anchor="end">182 张</text>
+  </g>
+  <g id="organizer" data-name="主办方条" data-order="7">
+    <rect x="0" y="648" width="1200" height="72" fill="#0C2B37"/>
+    <text x="72" y="691.97" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="20" fill="#9CC3CF">主办：栎夏音乐节组委会（虚构）</text>
+    <text x="1128" y="691.97" font-family='"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="20" fill="#9CC3CF" text-anchor="end">本页票务数字为自拟演示数据</text>
+  </g>
+</svg>
